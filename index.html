@@ -1,0 +1,1798 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laporan PKL — Manggala Abimata Hafidh</title>
+    <meta
+      name="description"
+      content="Laporan Praktik Kerja Lapangan di Illiyin Studio."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar" id="top">
+      <div class="container navbar-inner">
+        <a href="#cover" class="navbar-brand" data-page-link="cover"
+          >Laporan PKL</a
+        >
+
+        <nav aria-label="Navigasi Laporan PKL">
+          <ul class="nav-links">
+            <li>
+              <a href="#cover" class="nav-link is-active" data-page-link="cover"
+                >Cover</a
+              >
+            </li>
+            <li>
+              <a
+                href="#profil-pribadi"
+                class="nav-link"
+                data-page-link="profil-pribadi"
+                >Profil Pribadi</a
+              >
+            </li>
+            <li>
+              <a
+                href="#profil-industri"
+                class="nav-link"
+                data-page-link="profil-industri"
+                >Profil Industri</a
+              >
+            </li>
+            <li>
+              <a
+                href="#pendahuluan"
+                class="nav-link"
+                data-page-link="pendahuluan"
+                >Pendahuluan</a
+              >
+            </li>
+            <li>
+              <a
+                href="#project-pkl"
+                class="nav-link"
+                data-page-link="project-pkl"
+                >Project PKL</a
+              >
+            </li>
+            <li>
+              <a href="#penutup" class="nav-link" data-page-link="penutup"
+                >Penutup</a
+              >
+            </li>
+            <li>
+              <a
+                href="#dokumentasi"
+                class="nav-link"
+                data-page-link="dokumentasi"
+                >Dokumentasi</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Ganti mode terang atau gelap"
+          >
+            ☾
+          </button>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            >
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+          <li>
+            <a
+              href="#cover"
+              class="mobile-nav-link is-active"
+              data-page-link="cover"
+              >Cover</a
+            >
+          </li>
+          <li>
+            <a
+              href="#profil-pribadi"
+              class="mobile-nav-link"
+              data-page-link="profil-pribadi"
+              >Profil Pribadi</a
+            >
+          </li>
+          <li>
+            <a
+              href="#profil-industri"
+              class="mobile-nav-link"
+              data-page-link="profil-industri"
+              >Profil Industri &amp; Dunia Kerja</a
+            >
+          </li>
+          <li>
+            <a
+              href="#pendahuluan"
+              class="mobile-nav-link"
+              data-page-link="pendahuluan"
+              >Pendahuluan</a
+            >
+          </li>
+          <li>
+            <a
+              href="#project-pkl"
+              class="mobile-nav-link"
+              data-page-link="project-pkl"
+              >Kompetensi &amp; Project PKL</a
+            >
+          </li>
+          <li>
+            <a href="#penutup" class="mobile-nav-link" data-page-link="penutup"
+              >Penutup</a
+            >
+          </li>
+          <li>
+            <a
+              href="#dokumentasi"
+              class="mobile-nav-link"
+              data-page-link="dokumentasi"
+              >Dokumentasi PKL</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Teks berjalan (kanan ke kiri). Ubah tulisan di bagian marquee-item di dalam kedua marquee-group -->
+    <div
+      class="marquee"
+      role="img"
+      aria-label="PRAKTIK KERJA LAPANGAN 2026 — ILLIYIN STUDIO — FRONTEND DEVELOPER — MY INTERNSHIP JOURNEY"
+    >
+      <div class="marquee-track" id="marqueeTrack" aria-hidden="true">
+        <div class="marquee-group">
+          <span class="marquee-item">PRAKTIK KERJA LAPANGAN 2026</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">UJI PASKA PKL</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">LAPORAN PKL</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">ILLIYIN STUDIO</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">FRONTEND DEVELOPER</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">MY INTERNSHIP JOURNEY</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">SMK HEBAT SMK BISA</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">MANGGALA ABIMATA HAFIDH</span
+          ><span class="marquee-sep">—</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">PRAKTIK KERJA LAPANGAN 2026</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">UJI PASKA PKL</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">LAPORAN PKL</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">ILLIYIN STUDIO</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">FRONTEND DEVELOPER</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">MY INTERNSHIP JOURNEY</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">SMK HEBAT SMK BISA</span
+          ><span class="marquee-sep">—</span>
+          <span class="marquee-item">MANGGALA ABIMATA HAFIDH</span
+          ><span class="marquee-sep">—</span>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ==================== COVER ==================== -->
+      <section id="cover" class="cover is-page-active" data-page-title="Cover">
+        <div class="container">
+          <div class="cover-hero">
+            <div class="cover-text">
+              <p class="cover-kicker">PRAKTIK KERJA LAPANGAN · 2026</p>
+              <h1 class="cover-title">My Internship Journey</h1>
+              <p class="cover-subtitle">
+                Laporan kegiatan, pembelajaran, serta pengalaman kerja selama
+                menjalani Praktik Kerja Lapangan di Illiyin Studio.
+              </p>
+              <p class="typing-line" aria-live="off">
+                <span id="typedText"></span
+                ><span class="caret" aria-hidden="true"></span>
+              </p>
+
+              <div class="cover-actions">
+                <a
+                  href="#profil-pribadi"
+                  class="btn-primary"
+                  data-page-link="profil-pribadi"
+                  >Mulai Membaca</a
+                >
+                <a
+                  href="#project-pkl"
+                  class="btn-secondary"
+                  data-page-link="project-pkl"
+                  >Lihat Project PKL</a
+                >
+              </div>
+            </div>
+            <div
+              class="cover-visual"
+              aria-label="Animasi logo SMK Negeri 8 Malang dan illiyin studio"
+              role="img"
+            >
+              <div class="logo-slot logo-slot--a">
+                <svg
+                  class="logo-anim"
+                  viewBox="0 0 560 430"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <image
+                      id="smkImg"
+                      width="269"
+                      height="291"
+                      href="data:image/webp;base64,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"
+                    />
+                    <linearGradient
+                      id="smkNeon"
+                      gradientUnits="userSpaceOnUse"
+                      x1="0"
+                      y1="0"
+                      x2="269"
+                      y2="291"
+                    >
+                      <stop offset="0" stop-color="#3FA2FF" />
+                      <stop offset="0.5" stop-color="#FF3B30" />
+                      <stop offset="1" stop-color="#FFC83D" />
+                    </linearGradient>
+                    <filter
+                      id="smkBlur"
+                      x="-25%"
+                      y="-25%"
+                      width="150%"
+                      height="150%"
+                    >
+                      <feGaussianBlur stdDeviation="9" />
+                    </filter>
+                    <filter
+                      id="smkNeonGlow"
+                      x="-15%"
+                      y="-15%"
+                      width="130%"
+                      height="130%"
+                    >
+                      <feGaussianBlur
+                        in="SourceGraphic"
+                        stdDeviation="1.3"
+                        result="b"
+                      />
+                      <feMerge>
+                        <feMergeNode in="b" />
+                        <feMergeNode in="SourceGraphic" />
+                      </feMerge>
+                    </filter>
+                    <filter
+                      id="smkWhite"
+                      x="-5%"
+                      y="-5%"
+                      width="110%"
+                      height="110%"
+                    >
+                      <feColorMatrix
+                        type="matrix"
+                        values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"
+                      />
+                    </filter>
+                    <filter
+                      id="smkTextGlow"
+                      x="-10%"
+                      y="-80%"
+                      width="120%"
+                      height="260%"
+                    >
+                      <feGaussianBlur stdDeviation="6" />
+                    </filter>
+                  </defs>
+                  <g transform="translate(141.5 14) scale(1.031)">
+                    <!-- Cahaya lembut di sekeliling logo (hanya di area logo) -->
+                    <g class="smk-halo">
+                      <use href="#smkImg" filter="url(#smkBlur)" />
+                    </g>
+                    <!-- Logo berwarna asli -->
+                    <g class="smk-fill"><use href="#smkImg" /></g>
+                    <!-- Kilau terang di seluruh lekukan logo -->
+                    <g class="smk-flash">
+                      <use href="#smkImg" filter="url(#smkWhite)" />
+                    </g>
+                    <!-- Garis neon yang menelusuri lekukan di dalam logo (biru, merah, oranye) -->
+                    <g class="smk-neon" filter="url(#smkNeonGlow)">
+                      <g class="smk-n smk-n--outer" stroke="url(#smkNeon)">
+                        <path
+                          pathLength="1"
+                          d="M53,4 L3,47 L3,50 L5,54 L5,58 L31,159 L31,163 L33,167 L34,175 L36,179 L36,183 L38,187 L38,191 L58,268 L133,290 L145,290 L229,260 L232,251 L237,217 L245,178 L245,172 L247,168 L248,156 L253,134 L255,116 L257,112 L258,101 L261,90 L261,83 L266,62 L266,56 L268,50 L268,40 L221,3 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M10,49 L10,53 L33,147 L35,151 L35,155 L56,237 L56,241 L61,257 L61,261 L63,263 L73,265 L79,268 L96,272 L106,276 L110,276 L113,278 L137,285 L141,285 L225,255 L233,215 L234,204 L236,199 L246,138 L249,127 L249,121 L251,116 L251,110 L253,105 L259,66 L261,61 L263,44 L218,8 L57,8 Z"
+                        />
+                      </g>
+                      <g class="smk-n smk-n--blue" stroke="#3FA2FF">
+                        <path
+                          pathLength="1"
+                          d="M124,60 L152,59 L154,67 L168,71 L180,78 L185,74 L187,74 L205,92 L205,95 L202,98 L202,100 L209,113 L212,125 L214,127 L217,126 L220,127 L220,155 L213,156 L209,170 L202,182 L202,185 L205,187 L205,190 L186,209 L180,204 L169,211 L152,216 L153,220 L152,223 L125,223 L124,216 L110,212 L96,204 L92,208 L89,208 L71,189 L75,183 L68,171 L64,157 L56,155 L56,128 L58,126 L63,127 L65,123 L67,113 L74,100 L74,97 L71,95 L71,93 L90,74 L96,78 L108,71 L123,67 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M121,56 L119,57 L120,61 L117,65 L102,70 L98,73 L95,72 L91,68 L66,92 L66,95 L70,100 L65,109 L63,117 L59,123 L56,122 L53,123 L53,160 L61,161 L69,180 L69,184 L66,187 L66,189 L90,214 L92,214 L96,210 L99,210 L108,215 L117,217 L120,220 L119,222 L120,226 L152,226 L155,227 L157,226 L157,219 L159,217 L168,215 L179,209 L184,214 L186,214 L210,190 L211,187 L207,184 L207,180 L212,172 L214,163 L216,160 L223,159 L224,128 L222,122 L217,123 L215,121 L210,107 L206,101 L207,98 L211,95 L211,93 L186,68 L184,68 L179,73 L170,68 L159,65 L156,61 L156,56 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M128,71 L149,71 L157,73 L175,81 L184,88 L195,101 L202,114 L205,123 L207,136 L205,159 L197,178 L190,187 L181,196 L169,204 L156,209 L146,211 L131,211 L112,206 L97,197 L89,190 L80,178 L73,162 L70,147 L70,135 L72,123 L76,112 L85,97 L104,80 L117,74 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M125,61 L124,68 L107,73 L97,79 L94,79 L92,76 L89,76 L72,93 L76,98 L76,100 L69,112 L65,127 L58,128 L58,155 L63,154 L65,156 L69,170 L76,182 L76,185 L72,189 L90,207 L95,203 L97,203 L109,210 L124,214 L125,222 L151,222 L152,214 L168,210 L179,203 L182,203 L186,207 L204,189 L200,183 L208,169 L211,156 L213,154 L219,154 L219,128 L213,128 L211,126 L208,114 L200,99 L203,95 L203,92 L186,75 L182,79 L179,79 L167,72 L153,68 L151,66 L151,61 Z"
+                        />
+                      </g>
+                      <g class="smk-n smk-n--red" stroke="#FF3B30">
+                        <path
+                          pathLength="1"
+                          d="M149,241 L152,244 L151,247 L147,246 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M117,241 L119,242 L118,247 L115,246 L115,243 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M129,238 L129,252 L138,253 L137,251 L132,251 L130,249 L130,238 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M161,238 L161,252 L163,251 L164,244 L167,246 L171,252 L173,252 L174,238 L172,238 L172,243 L169,246 L164,237 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M115,237 L111,248 L111,252 L114,249 L120,249 L124,252 L119,237 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M184,236 L179,240 L178,245 L179,249 L182,252 L188,253 L192,251 L193,245 L188,245 L191,248 L189,251 L182,250 L180,247 L181,240 L185,237 L191,239 L189,236 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M149,236 L143,252 L146,249 L153,249 L156,252 L152,238 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M91,236 L91,252 L92,252 L93,247 L95,247 L97,252 L99,252 L102,245 L104,246 L104,251 L106,252 L106,237 L103,236 L100,244 L97,245 L95,237 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M90,169 L92,170 L95,179 L100,187 L109,197 L108,199 L100,195 L85,179 L84,175 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M106,163 L115,162 L116,168 L118,168 L118,163 L121,162 L122,167 L124,168 L124,165 L127,162 L129,169 L130,169 L131,162 L135,164 L135,169 L136,169 L136,164 L138,162 L141,163 L141,169 L143,167 L144,162 L147,163 L147,169 L149,167 L150,162 L153,163 L153,168 L155,167 L156,162 L159,163 L159,168 L161,168 L162,162 L170,162 L171,166 L166,182 L162,190 L158,194 L155,194 L152,192 L156,173 L154,173 L152,185 L149,192 L143,191 L128,192 L125,186 L122,172 L121,172 L121,177 L125,192 L118,194 L109,179 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M176,160 L184,168 L174,187 L167,195 L162,197 L161,194 L165,189 L170,178 L173,161 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M101,159 L103,160 L108,181 L115,193 L113,197 L104,189 L97,178 L93,166 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M74,142 L86,142 L87,143 L87,152 L90,165 L83,173 L80,171 L76,161 L73,144 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M138,145 L141,144 L142,142 L145,144 L143,142 L143,139 L141,138 L143,135 L145,137 L147,135 L150,137 L152,135 L160,136 L158,138 L160,141 L156,142 L159,145 L158,147 L156,146 L139,147 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M116,138 L118,135 L120,135 L122,138 L125,136 L126,144 L128,144 L128,138 L130,136 L134,135 L138,136 L137,140 L134,138 L134,140 L137,141 L137,144 L131,147 L124,147 L123,144 L120,147 L118,147 L116,144 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M183,120 L185,120 L187,124 L188,140 L187,141 L175,141 L172,138 L169,138 L167,140 L167,143 L169,145 L172,145 L175,142 L187,142 L188,143 L187,157 L184,163 L171,155 L170,150 L166,149 L162,144 L162,140 L164,136 L170,133 L170,129 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M92,119 L94,119 L98,123 L104,126 L107,129 L107,133 L112,135 L115,139 L114,146 L111,149 L107,150 L107,153 L105,155 L100,157 L93,163 L91,162 L89,143 L90,142 L102,142 L105,145 L108,145 L110,143 L110,140 L108,138 L105,138 L102,141 L90,141 L89,140 L89,129 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M105,117 L110,100 L118,87 L124,90 L120,110 L122,110 L124,96 L127,89 L149,89 L153,99 L154,110 L156,110 L156,105 L152,89 L155,87 L158,87 L163,93 L168,104 L171,115 L171,120 L162,121 L160,115 L157,121 L155,120 L154,115 L151,121 L149,120 L148,115 L145,121 L143,120 L142,115 L139,121 L136,119 L136,115 L133,121 L130,119 L130,115 L128,116 L127,121 L124,119 L124,115 L121,121 L118,120 L118,115 L116,116 L115,121 L106,121 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M114,84 L115,87 L107,102 L103,121 L101,122 L93,115 L94,110 L102,95 L110,86 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M107,83 L108,85 L100,94 L92,111 L90,112 L85,106 L86,102 L100,87 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M167,81 L181,90 L193,104 L192,108 L187,113 L185,112 L183,105 L178,96 L172,88 L166,83 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M113,80 L118,77 L131,74 L146,74 L156,76 L162,79 L162,81 L157,84 L142,87 L125,86 L116,83 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M222,54 L226,52 L228,56 L224,58 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M226,51 L222,52 L221,56 L217,60 L217,64 L218,64 L219,59 L223,59 L225,61 L222,67 L226,64 L226,60 L229,56 L228,52 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M54,51 L49,55 L49,58 L51,60 L58,59 L62,60 L62,63 L60,66 L54,66 L58,68 L64,64 L64,59 L61,57 L52,58 L51,55 L53,53 L58,53 L57,51 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M212,45 L210,47 L206,58 L208,57 L212,49 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M194,41 L198,39 L203,44 L201,46 L196,46 L194,44 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M79,40 L75,42 L76,44 L75,51 L73,51 L69,45 L65,46 L70,59 L71,59 L70,55 L71,52 L76,57 L79,56 L78,54 L79,48 L82,50 L84,54 L84,51 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M195,37 L192,41 L189,51 L193,47 L195,47 L198,51 L198,54 L200,55 L199,49 L203,47 L205,43 L203,40 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M98,34 L95,36 L92,42 L90,42 L87,37 L87,42 L90,51 L91,51 L91,47 L93,44 L96,44 L100,48 L102,48 L96,41 L96,37 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M175,32 L172,47 L181,49 L174,45 L176,40 L182,41 L176,37 L178,34 L181,34 L181,33 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M155,30 L152,35 L153,42 L156,45 L166,44 L167,41 L166,38 L162,38 L164,40 L162,44 L157,44 L154,41 L154,33 L156,31 L162,30 L165,33 L166,31 L162,29 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M126,29 L125,29 L124,38 L116,30 L114,30 L115,44 L117,44 L116,40 L117,36 L119,36 L126,44 L128,43 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M135,28 L134,43 L135,44 L145,44 L145,43 L138,43 L136,41 L137,36 L144,36 L144,35 L138,35 L136,33 L136,30 L144,29 L144,28 Z"
+                        />
+                      </g>
+                      <g class="smk-n smk-n--orange" stroke="#FFB020">
+                        <path
+                          pathLength="1"
+                          d="M112,200 L117,197 L129,194 L146,194 L157,197 L163,200 L164,202 L150,207 L133,208 L116,204 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M187,170 L192,176 L192,179 L177,195 L168,200 L167,198 L176,188 L184,172 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M202,142 L203,143 L203,153 L197,171 L193,174 L187,167 L190,143 L191,142 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M194,109 L197,111 L203,129 L203,140 L202,141 L191,141 L190,140 L189,125 L187,117 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M84,108 L87,113 L90,115 L87,129 L87,140 L86,141 L74,141 L73,138 L76,121 L81,109 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M162,84 L164,84 L174,94 L182,108 L184,116 L176,123 L173,120 L173,115 L169,101 L161,87 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M130,72 L115,76 L105,81 L93,90 L85,99 L77,113 L73,125 L72,151 L76,166 L82,179 L89,188 L99,197 L111,204 L127,209 L136,210 L150,209 L166,204 L176,198 L185,191 L196,177 L201,167 L205,150 L204,124 L202,121 L201,115 L193,100 L177,84 L164,77 L147,72 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M115,200 L115,202 L129,206 L148,206 L161,202 L160,200 L156,198 L140,195 L125,196 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M187,172 L185,173 L182,181 L171,195 L171,197 L180,191 L189,181 L190,175 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M88,172 L86,175 L87,180 L98,192 L105,196 L105,194 L96,183 L91,172 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M107,164 L111,180 L115,188 L119,192 L123,190 L119,173 L120,171 L124,172 L127,188 L129,190 L149,190 L152,179 L152,174 L154,171 L156,171 L157,177 L154,191 L159,192 L166,179 L169,169 L168,163 L164,163 L160,170 L158,168 L154,170 L150,168 L147,170 L145,166 L142,170 L139,168 L139,166 L136,170 L133,168 L133,166 L130,170 L127,168 L123,170 L121,167 L117,170 L113,163 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M177,162 L174,164 L172,176 L164,195 L172,188 L181,172 L182,168 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M99,162 L95,165 L96,173 L104,187 L110,193 L114,195 L105,177 L102,162 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M200,143 L191,144 L191,153 L188,166 L192,171 L196,170 L199,163 L202,150 L202,144 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M76,143 L75,149 L77,159 L81,170 L84,170 L88,166 L86,147 L84,143 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M182,122 L171,130 L171,133 L164,140 L164,145 L171,150 L171,153 L181,160 L185,160 L186,155 L186,144 L185,143 L176,143 L173,146 L168,146 L165,142 L168,137 L173,137 L174,139 L177,140 L185,140 L187,137 L185,123 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M92,122 L90,132 L90,138 L92,140 L102,140 L105,137 L109,137 L111,139 L111,144 L109,146 L104,146 L101,143 L92,143 L90,145 L92,159 L94,160 L106,153 L106,150 L112,146 L113,138 L106,133 L105,128 L95,122 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M193,112 L189,116 L191,139 L200,140 L202,138 L201,126 L196,112 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M85,111 L81,112 L76,126 L75,138 L77,140 L85,139 L86,126 L88,121 L88,115 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M107,115 L108,119 L114,119 L117,113 L119,114 L119,117 L123,113 L126,116 L129,113 L132,116 L135,113 L138,116 L142,113 L144,117 L147,113 L150,116 L153,113 L156,116 L158,116 L158,114 L160,113 L163,119 L170,118 L165,100 L158,89 L154,90 L158,109 L157,112 L153,111 L149,90 L127,91 L124,103 L124,110 L120,112 L119,106 L122,94 L122,90 L120,89 L116,91 L111,101 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M103,88 L96,92 L87,103 L87,107 L89,109 L91,109 L96,98 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M173,87 L181,99 L186,110 L189,110 L191,105 L188,99 L177,88 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M163,87 L170,100 L174,113 L174,118 L177,121 L182,117 L183,114 L174,96 L166,87 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M112,87 L105,93 L97,106 L95,111 L95,116 L99,119 L102,119 L104,107 L112,90 Z"
+                        />
+                        <path
+                          pathLength="1"
+                          d="M117,79 L118,82 L128,85 L147,85 L156,83 L159,81 L158,78 L142,75 L127,76 Z"
+                        />
+                      </g>
+                    </g>
+                  </g>
+                  <text
+                    class="smk-text-glow"
+                    x="280"
+                    y="398"
+                    text-anchor="middle"
+                    fill="currentColor"
+                    font-weight="700"
+                    font-size="40"
+                    textLength="470"
+                    lengthAdjust="spacingAndGlyphs"
+                    filter="url(#smkTextGlow)"
+                  >
+                    SMK NEGERI 8 MALANG
+                  </text>
+                  <text
+                    class="smk-text"
+                    x="280"
+                    y="398"
+                    text-anchor="middle"
+                    fill="currentColor"
+                    font-weight="700"
+                    font-size="40"
+                    textLength="470"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    SMK NEGERI 8 MALANG
+                  </text>
+                </svg>
+              </div>
+              <div class="logo-slot logo-slot--b">
+                <svg
+                  class="logo-anim"
+                  viewBox="0 0 560 430"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <radialGradient id="haloGrad" cx="50%" cy="50%" r="50%">
+                      <stop
+                        offset="0"
+                        stop-color="currentColor"
+                        stop-opacity="0.65"
+                      />
+                      <stop
+                        offset="0.35"
+                        stop-color="currentColor"
+                        stop-opacity="0.32"
+                      />
+                      <stop
+                        offset="0.7"
+                        stop-color="currentColor"
+                        stop-opacity="0.1"
+                      />
+                      <stop
+                        offset="1"
+                        stop-color="currentColor"
+                        stop-opacity="0"
+                      />
+                    </radialGradient>
+                    <filter
+                      id="blurSm"
+                      x="-30%"
+                      y="-30%"
+                      width="160%"
+                      height="160%"
+                    >
+                      <feGaussianBlur stdDeviation="10" />
+                    </filter>
+                    <filter
+                      id="blurLg"
+                      x="-60%"
+                      y="-60%"
+                      width="220%"
+                      height="220%"
+                    >
+                      <feGaussianBlur stdDeviation="26" />
+                    </filter>
+                    <filter
+                      id="blurRay"
+                      x="-50%"
+                      y="-10%"
+                      width="200%"
+                      height="120%"
+                    >
+                      <feGaussianBlur stdDeviation="6" />
+                    </filter>
+                  </defs>
+
+                  <g transform="translate(19 14)">
+                    <!-- Sinar cahaya di belakang logo -->
+                    <g class="logo-rays">
+                      <circle cx="261" cy="150" r="250" fill="url(#haloGrad)" />
+                      <circle cx="261" cy="150" r="150" fill="url(#haloGrad)" />
+                    </g>
+
+                    <!-- Cahaya menyala (glow) -->
+                    <g class="logo-glow" fill="currentColor">
+                      <path
+                        d="M151,18 L144,46 L133,79 L127,106 L129,112 L134,117 L161,133 L166,138 L169,150 L132,271 L131,279 L222,279 L258,158 L255,146 L220,124 L214,113 L216,100 L238,30 L240,18 Z"
+                        filter="url(#blurLg)"
+                      />
+                      <path
+                        d="M299,18 L264,138 L264,143 L267,150 L300,171 L307,181 L305,197 L281,279 L371,279 L392,205 L394,191 L389,181 L355,159 L352,145 L389,18 Z"
+                        filter="url(#blurLg)"
+                      />
+                      <path
+                        d="M151,18 L144,46 L133,79 L127,106 L129,112 L134,117 L161,133 L166,138 L169,150 L132,271 L131,279 L222,279 L258,158 L255,146 L220,124 L214,113 L216,100 L238,30 L240,18 Z"
+                        filter="url(#blurSm)"
+                      />
+                      <path
+                        d="M299,18 L264,138 L264,143 L267,150 L300,171 L307,181 L305,197 L281,279 L371,279 L392,205 L394,191 L389,181 L355,159 L352,145 L389,18 Z"
+                        filter="url(#blurSm)"
+                      />
+                    </g>
+
+                    <!-- Garis outline yang digambar -->
+                    <g
+                      class="logo-stroke"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path
+                        pathLength="1"
+                        d="M151,18 L144,46 L133,79 L127,106 L129,112 L134,117 L161,133 L166,138 L169,150 L132,271 L131,279 L222,279 L258,158 L255,146 L220,124 L214,113 L216,100 L238,30 L240,18 Z"
+                      />
+                      <path
+                        pathLength="1"
+                        d="M299,18 L264,138 L264,143 L267,150 L300,171 L307,181 L305,197 L281,279 L371,279 L392,205 L394,191 L389,181 L355,159 L352,145 L389,18 Z"
+                      />
+                    </g>
+
+                    <!-- Isi logo -->
+                    <g
+                      class="logo-fill"
+                      fill="currentColor"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M151,18 L144,46 L133,79 L127,106 L129,112 L134,117 L161,133 L166,138 L169,150 L132,271 L131,279 L222,279 L258,158 L255,146 L220,124 L214,113 L216,100 L238,30 L240,18 Z"
+                      />
+                      <path
+                        d="M299,18 L264,138 L264,143 L267,150 L300,171 L307,181 L305,197 L281,279 L371,279 L392,205 L394,191 L389,181 L355,159 L352,145 L389,18 Z"
+                      />
+                    </g>
+                  </g>
+
+                  <text
+                    class="logo-text"
+                    x="280"
+                    y="398"
+                    text-anchor="middle"
+                    fill="currentColor"
+                    font-size="76"
+                    textLength="470"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    <tspan font-weight="700">illiyin</tspan>
+                    <tspan font-weight="400">studio</tspan>
+                  </text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <dl class="cover-meta is-hidden-temp">
+            <div class="meta-item">
+              <dt>Nama Penyusun</dt>
+              <dd>Manggala Abimata Hafidh</dd>
+            </div>
+            <div class="meta-item">
+              <dt>NIS / Kelas</dt>
+              <dd class="tabular-nums">5753-1405.63 / XII RPL C</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Program Keahlian</dt>
+              <dd>Rekayasa Perangkat Lunak (RPL)</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Nama Sekolah</dt>
+              <dd>SMK Negeri 8 Malang</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Tempat / Instansi PKL</dt>
+              <dd>Illiyin Studio - Malang</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Periode PKL</dt>
+              <dd class="tabular-nums">13 Juli 2026 – 23 Desember 2026</dd>
+            </div>
+          </dl>
+
+          <!-- Statistik singkat (angka berhitung naik saat terlihat) -->
+          <div class="stats-grid is-hidden-temp">
+            <div class="stat-card">
+              <span class="stat-number" data-target="3">0</span
+              ><span class="stat-label">Project Selesai</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="4">0</span
+              ><span class="stat-label">Bulan Pelaksanaan</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="18">0</span
+              ><span class="stat-label">Komponen UI Terdokumentasi</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="14">0</span
+              ><span class="stat-label">Celah Tampilan Ditemukan</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROFIL PRIBADI ==================== -->
+      <section
+        id="profil-pribadi"
+        class="section section--white"
+        data-page-title="Profil Pribadi"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">00 — Profil Pribadi</span>
+            <h2 class="section-title">Mengenal Penyusun Laporan</h2>
+          </div>
+
+          <div class="about-layout">
+            <!-- Foto profil: bergeser otomatis. Ubah waktu geser di JS (INTERVAL, dalam milidetik) -->
+            <div class="about-photos">
+              <div
+                class="slider"
+                id="aboutSlider"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Foto profil"
+              >
+                <div class="slider-track" id="sliderTrack">
+                  <figure class="slide">
+                    <img src="assets/profil-pribadi/profil2.jpg" alt="" />
+                  </figure>
+                </div>
+              </div>
+            </div>
+
+            <!-- Biodata diri -->
+            <div class="about-bio">
+              <span class="bio-kicker">Biodata Diri</span>
+              <h3 class="bio-name">Manggala Abimata Hafidh</h3>
+              <p class="bio-role">
+                Rekayasa Perangkat Lunak · SMK Negeri 8 Malang
+              </p>
+              <dl class="bio-list">
+                <div class="bio-row">
+                  <dt>Nama Lengkap</dt>
+                  <dd>Manggala Abimata Hafidh</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>NIS</dt>
+                  <dd>5753/1405.63</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Kelas</dt>
+                  <dd>XII RPL C</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Program Keahlian</dt>
+                  <dd>Rekayasa Perangkat Lunak (RPL)</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Sekolah</dt>
+                  <dd>SMK Negeri 8 Malang</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Tempat, Tanggal Lahir</dt>
+                  <dd>25 April 2009</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Alamat</dt>
+                  <dd>Jl. Ken Arok Gang 2 Pagentan - Singosari Kab. Malang</dd>
+                </div>
+                <div class="bio-row">
+                  <dt>Email</dt>
+                  <dd>manggala.abimata@gmail.com</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROFIL INDUSTRI ==================== -->
+      <section
+        id="profil-industri"
+        class="section section--soft"
+        data-page-title="Profil Industri"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">01 — Profil Instansi</span>
+            <h2 class="section-title">Profil Industri &amp; Dunia Kerja</h2>
+          </div>
+
+          <!-- 1. Sejarah & Peran -->
+          <div class="ind-block" id="ind-sejarah">
+            <span class="ind-block-label">1 — Sejarah &amp; Peran</span>
+            <div class="ind-history">
+              <div>
+                <span class="ind-eyebrow">Awal Mula</span>
+                <h3 class="ind-panel-title">
+                  Dari tim kecil menjadi studio digital
+                </h3>
+                <div class="prose">
+                  <p>
+                    Illiyin Studio adalah agensi digital kreatif yang berbasis
+                    di Malang, Jawa Timur, Indonesia. Didirikan pada tahun 2015
+                    oleh mahasiswa dari Fakultas Ilmu Komputer, Universitas
+                    Negeri Malang.
+                  </p>
+                  <p>
+                    Berawal dari sebuah perusahaan perangkat lunak berskala
+                    kecil, kini Illiyin Studio telah berkembang menjadi mitra
+                    agensi digital yang telah melayani pelanggan dari dalam
+                    negeri maupun luar negeri.
+                  </p>
+                </div>
+              </div>
+
+              <figure class="ind-photo">
+                <div class="media-frame ind-photo-frame">
+                  <img
+                    src="https://raw.githubusercontent.com/manggalaabimata-alt/aset-laporan-internship-mang/refs/heads/main/illiyin-1.webp"
+                    alt="Suasana Illiyin Studio"
+                    loading="lazy"
+                  />
+                </div>
+              </figure>
+            </div>
+          </div>
+
+          <!-- 2. Statistik -->
+          <div class="ind-block" id="ind-statistik">
+            <span class="ind-block-label">2 — Statistik</span>
+            <div class="ind-stats">
+              <div class="ind-stat">
+                <span class="ind-stat-num"
+                  ><span data-count="10">10</span><sup>+</sup></span
+                ><span class="ind-stat-label">Tahun Pengalaman</span
+                ><span class="ind-stat-sub">Berkarya di industri digital</span>
+              </div>
+              <div class="ind-stat">
+                <span class="ind-stat-num"
+                  ><span data-count="25">25</span><sup>+</sup></span
+                ><span class="ind-stat-label">Anggota Aktif</span
+                ><span class="ind-stat-sub">Desainer &amp; engineer</span>
+              </div>
+              <div class="ind-stat">
+                <span class="ind-stat-num"
+                  ><span data-count="200">200</span><sup>+</sup></span
+                ><span class="ind-stat-label">Klien</span
+                ><span class="ind-stat-sub">11 Negara · 5 Benua</span>
+              </div>
+              <div class="ind-stat">
+                <span class="ind-stat-num"
+                  ><span data-count="100">100</span><sup>+</sup></span
+                ><span class="ind-stat-label">Proyek Selesai</span
+                ><span class="ind-stat-sub">Dari web hingga aplikasi</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Layanan -->
+          <div class="ind-block" id="ind-layanan">
+            <span class="ind-block-label">3 — Layanan</span>
+            <div class="ind-services">
+              <div>
+                <span class="ind-eyebrow">Layanan Utama (Core Services)</span>
+                <ul class="ind-pills">
+                  <li class="ind-pill">Branding &amp; Identity</li>
+                  <li class="ind-pill">Landingpage System</li>
+                  <li class="ind-pill">Web Apps &amp; SaaS</li>
+                  <li class="ind-pill">Mobile Apps</li>
+                  <li class="ind-pill">Ongoing Support</li>
+                </ul>
+              </div>
+              <div>
+                <span class="ind-eyebrow">Cakupan Layanan</span>
+                <div class="prose">
+                  <p>
+                    Layanan mencakup seluruh siklus produk: membangun desain
+                    visual, pengembangan aplikasi web dan mobile, hingga
+                    mendampingi produk setelah rilis.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sumber -->
+          <p class="ind-source">
+            Sumber:
+            <a
+              href="https://illiyin.studio/studio"
+              target="_blank"
+              rel="noopener noreferrer"
+              >illiyin.studio/studio</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== PENDAHULUAN ==================== -->
+      <section
+        id="pendahuluan"
+        class="section section--white"
+        data-page-title="Pendahuluan"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">02 — Pendahuluan</span>
+            <h2 class="section-title">Pendahuluan</h2>
+            <p class="section-lead">
+              Landasan pelaksanaan Praktik Kerja Lapangan beserta tujuan dan
+              manfaat utama yang diperoleh siswa selama berinteraksi dengan
+              lingkungan kerja nyata.
+            </p>
+          </div>
+
+          <div class="subsection-stack">
+            <article class="subsection-block">
+              <div>
+                <span class="subsection-number">2.1</span>
+                <h3 class="subsection-heading">Latar Belakang PKL</h3>
+              </div>
+              <div class="prose">
+                <p>
+                  Praktik Kerja Lapangan (PKL) Merupakan salah satu kurikulum
+                  yang wajib diikuti oleh peserta didik Sekolah Menengah
+                  Kejuruan (SMK) guna memberikan kesempatan peserta didik untuk
+                  belajar langsung dari praktik sehari - hari di lingkungan
+                  dunia kerja.
+                </p>
+                <p>
+                  Dunia kerja saat ini bergerak dengan sangat cepat dan menuntut
+                  lulusan yang tidak hanya paham teori, namun juga siap terjun
+                  menghadapi tantangan yang ada di lapangan. Bekal materi di
+                  ruang kelas sering kali belum cukup untuk penyelesaian masalah
+                  sesungguhnya yang dihadapi di Dunia Industri.
+                </p>
+              </div>
+            </article>
+
+            <article class="subsection-block">
+              <div>
+                <span class="subsection-number">2.2</span>
+                <h3 class="subsection-heading">Tujuan PKL</h3>
+              </div>
+              <ul class="clean-list">
+                <li>
+                  Mengimplementasikan materi pelajaran kejuruan di sekolah ke
+                  tugas yang nyata di lapangan dan mengasah hard skills maupun
+                  soft skills.
+                </li>
+                <li>
+                  Memperkenalkan alur kerja profesional, budaya kerja,
+                  kedisiplinan waktu, serta standar keselamatan dan etika kerja.
+                </li>
+                <li>
+                  Menambah / memperkuat pengetahuan tentang dunia kerja. Baik
+                  adab kepada sesama rekan kerja, cara menghasilkan uang dari
+                  sebuah layanan / produk, bagaimana cara industri bekerja, dan
+                  lain sebagainya.
+                </li>
+                <li>
+                  Menambah pengetahuan &amp; memotivasi diri bahwa produk
+                  digital yang bisa kita buat tanpa harus bertemu secara
+                  langsung dengan klien ternyata dapat menjadi sesuatu yang
+                  menghasilkan.
+                </li>
+              </ul>
+            </article>
+
+            <article class="subsection-block">
+              <div>
+                <span class="subsection-number">2.3</span>
+                <h3 class="subsection-heading">Manfaat PKL bagi Siswa</h3>
+              </div>
+              <ul class="clean-list">
+                <li>
+                  Memperoleh pengalaman kerja langsung yang memperkaya wawasan
+                  teknis di luar materi praktikum sekolah.
+                </li>
+                <li>
+                  Meningkatkan rasa percaya diri dalam berdiskusi,
+                  mempresentasikan hasil kerja, dan menerima umpan balik secara
+                  profesional.
+                </li>
+                <li>
+                  Membangun portofolio proyek terstruktur yang bermanfaat untuk
+                  persiapan uji kompetensi maupun jenjang karier setelah lulus.
+                </li>
+                <li>
+                  Memperluas jejaring profesional dengan praktisi industri dan
+                  pembimbing lapangan.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== KOMPETENSI & PROJECT ==================== -->
+      <section
+        id="project-pkl"
+        class="section section--soft"
+        data-page-title="Kompetensi & Project PKL"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">03 — Halaman Inti</span>
+            <h2 class="section-title">Kompetensi &amp; Project PKL</h2>
+            <p class="section-lead">
+              Ringkasan kompetensi yang dipelajari selama masa penempatan
+              beserta daftar proyek utama yang telah dikerjakan di bawah arahan
+              pembimbing lapangan.
+            </p>
+          </div>
+
+          <div class="competency-grid">
+            <div class="competency-box">
+              <h3 class="competency-title">Kompetensi Teknis (Hard Skills)</h3>
+              <ul class="clean-list">
+                <li>
+                  Membangun halaman web responsif menggunakan HTML5 semantik dan
+                  CSS modern (Flexbox &amp; Grid).
+                </li>
+                <li>
+                  Mengembangkan antarmuka aplikasi web berbasis komponen
+                  menggunakan Next.js.
+                </li>
+                <li>
+                  Melakukan slicing desain UI dari Figma menjadi kode tampilan
+                  yang presisi menggunakan Tailwind CSS.
+                </li>
+                <li>
+                  Menerapkan sistem navigasi halaman statis maupun dinamis
+                  (Dynamic Routing) serta optimasi aset dan font pada Next.js.
+                </li>
+                <li>
+                  Mengelola riwayat perubahan kode dan kolaborasi repositori
+                  menggunakan Git dan GitHub.
+                </li>
+                <li>
+                  Melakukan proses deployment aplikasi web ke Vercel serta
+                  debugging tata letak menggunakan Chrome DevTools.
+                </li>
+              </ul>
+            </div>
+            <div class="competency-box">
+              <h3 class="competency-title">
+                Kompetensi Profesional (Soft Skills)
+              </h3>
+              <ul class="clean-list">
+                <li>
+                  Komunikasi progres harian dan pelaporan kendala teknis secara
+                  jelas kepada pembimbing.
+                </li>
+                <li>
+                  Pengelolaan prioritas tugas sesuai tenggat waktu sprint
+                  mingguan tim.
+                </li>
+                <li>
+                  Ketelitian dalam menerjemahkan kebutuhan klien dan dokumen
+                  desain ke hasil akhir.
+                </li>
+                <li>
+                  Kedisiplinan kehadiran, dokumentasi pekerjaan, dan etika
+                  berkolaborasi di lingkungan kantor.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline perjalanan PKL -->
+          <h3 class="projects-subheading">Perjalanan PKL per Bulan</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 1 · Juli 2026</span>
+              <h4 class="timeline-title">Orientasi &amp; Adaptasi</h4>
+              <p class="timeline-text">
+                Mengenal lingkungan kerja, alur kerja, dan SOP yang berlaku di
+                Illiyin Studio, lalu mulai mempelajari materi kursus HTML &amp;
+                CSS Advanced yang diberikan mentor.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 2 · Agustus 2026</span>
+              <h4 class="timeline-title">
+                Mengerjakan Studi Kasus Website "Zocks" &amp; Kursus Javascript
+              </h4>
+              <p class="timeline-text">
+                Menerjemahkan desain dari Figma menjadi sebuah halaman website
+                "Zocks" yang nyata untuk mengimplementasikan kursus yang telah
+                diberikan di bulan sebelumnya, dan mempelajari kursus
+                Javascript.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 3 · September 2026</span>
+              <h4 class="timeline-title">
+                Membuat Website "Zocks" Menjadi Interaktif
+              </h4>
+              <p class="timeline-text">
+                Masih melanjutkan mempelajari Javascript dasar, lalu
+                mengimplementasikannya di Studi Kasus interaktif website
+                "Zocks".
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 4 · Oktober 2026</span>
+              <h4 class="timeline-title">Course React</h4>
+              <p class="timeline-text">
+                Mempelajari React di halaman dokumentasi resminya, sebagai
+                tahapan belajar yang kemudian mempelajari framework Next JS.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 5 · November 2026</span>
+              <h4 class="timeline-title">
+                Course Next.JS &amp; Studi Kasus WOCDB
+              </h4>
+              <p class="timeline-text">
+                Mulai mempelajari Next JS, dengan harapan agar segera bisa
+                mengikuti project nyata dari Illiyin Studio. Namun karena ada
+                suatu kendala saya tidak bisa mengikuti project tersebut,
+                sehingga saya diberikan studi kasus WOCDB yang
+                mengimplementasikan Next JS.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-month">Bulan 6 · Desember 2026</span>
+              <h4 class="timeline-title">Eksplorasi tentang Wordpress</h4>
+              <p class="timeline-text">lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+
+          <h3 class="projects-subheading">
+            Daftar Tugas yang Dikerjakan Selama Masa PKL
+          </h3>
+
+          <div class="project-list">
+            <!-- ===== PROJECT 1 ===== -->
+            <article class="project-card">
+              <div class="media-frame">
+                <img src="assets/project/Natours.png" alt="" />
+              </div>
+              <div class="project-body">
+                <span class="project-kicker"
+                  >Task 01 · 14 Juli 2026 - 27 Juli 2026</span
+                >
+                <h4 class="project-title">FRONTEND COURSE - Natours Project</h4>
+                <p class="project-desc">
+                  Front-End Course - Natours Project, Menjadi tugas pertama yang
+                  saya harus kerjakan selama Internship (Praktik Kerja Lapangan)
+                  di Illiyin Studio.
+                </p>
+                <div class="project-meta-list">
+                  <div class="project-meta-item">
+                    <span class="project-meta-label">Tools / Teknologi</span
+                    ><span class="project-meta-value">HTML5 · SCSS</span>
+                  </div>
+                  <div class="project-meta-item">
+                    <span class="project-meta-label"
+                      >Peran &amp; Hasil yang Dicapai</span
+                    ><span class="project-meta-value"
+                      >Memperkuat pemahaman tentang pengembangan website
+                      menggunakan HTML &amp; Advanced CSS. dan juga mempelajari
+                      optimasi responsif website.</span
+                    >
+                  </div>
+                </div>
+
+                <!-- TOMBOL KE PAGE PROJECT -->
+                <div class="project-footer">
+                  <a
+                    class="project-live-btn"
+                    href="https://manggalaabimata-alt.github.io/NatoursProject-InternshipMamang/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Site
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="16"
+                      height="16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17L17 7" />
+                      <path d="M8 7h9v9" />
+                    </svg>
+                  </a>
+                </div>
+                <!-- AKHIR TOMBOL KE PAGE PROJECT -->
+              </div>
+            </article>
+
+            <!-- ===== PROJECT 2 ===== -->
+            <article class="project-card">
+              <div class="media-frame">
+                <img src="assets/project/Trillo.png" alt="" />
+              </div>
+              <div class="project-body">
+                <span class="project-kicker">Task 02 · 28 Juli 2026</span>
+                <h4 class="project-title">FRONTEND COURSE - Trillo Project</h4>
+                <p class="project-desc">
+                  Halaman website ke-2 yang saya pelajari selama Internship
+                  (Praktik Kerja Lapangan) di Illiyin Studio.
+                </p>
+                <div class="project-meta-list">
+                  <div class="project-meta-item">
+                    <span class="project-meta-label">Tools / Teknologi</span
+                    ><span class="project-meta-value">HTML5 · CSS Flexbox</span>
+                  </div>
+                  <div class="project-meta-item">
+                    <span class="project-meta-label"
+                      >Peran &amp; Hasil yang Dicapai</span
+                    ><span class="project-meta-value"
+                      >Belajar mengenai tata letak website modern menggunakan
+                      CSS Flexbox.</span
+                    >
+                  </div>
+                </div>
+
+                <!-- TOMBOL KE PAGE PROJECT -->
+                <div class="project-footer">
+                  <a
+                    class="project-live-btn"
+                    href="https://manggalaabimata-alt.github.io/TrilloProject-InternshipMamang/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Site
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="16"
+                      height="16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17L17 7" />
+                      <path d="M8 7h9v9" />
+                    </svg>
+                  </a>
+                </div>
+                <!-- AKHIR TOMBOL KE PAGE PROJECT -->
+              </div>
+            </article>
+
+            <!-- ===== PROJECT 3 ===== -->
+            <article class="project-card">
+              <div class="media-frame">
+                <img src="assets/project/nexter.png" alt="" />
+              </div>
+              <div class="project-body">
+                <span class="project-kicker">Project 03 · 31 Juli 2026</span>
+                <h4 class="project-title">FRONTEND COURSE - Nexter Project</h4>
+                <p class="project-desc">Halaman.</p>
+                <div class="project-meta-list">
+                  <div class="project-meta-item">
+                    <span class="project-meta-label">Tools / Teknologi</span
+                    ><span class="project-meta-value"
+                      >CSS Variables · Chrome DevTools · Notion · Markdown</span
+                    >
+                  </div>
+                  <div class="project-meta-item">
+                    <span class="project-meta-label"
+                      >Peran &amp; Hasil yang Dicapai</span
+                    ><span class="project-meta-value"
+                      >Menyusun 18 komponen terdokumentasi dan menemukan 14
+                      celah tampilan mobile sebelum rilis produksi, sehingga
+                      konsistensi antarmuka meningkat signifikan.</span
+                    >
+                  </div>
+                </div>
+                <!-- TOMBOL KE PAGE PROJECT -->
+                <div class="project-footer">
+                  <a
+                    class="project-live-btn"
+                    href="https://manggalaabimata-alt.github.io/TrilloProject-InternshipMamang/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Site
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="16"
+                      height="16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17L17 7" />
+                      <path d="M8 7h9v9" />
+                    </svg>
+                  </a>
+                </div>
+                <!-- AKHIR TOMBOL KE PAGE PROJECT -->
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PENUTUP ==================== -->
+      <section
+        id="penutup"
+        class="section section--white"
+        data-page-title="Penutup"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">04 — Penutup</span>
+            <h2 class="section-title">Penutup</h2>
+            <p class="section-lead">
+              Rangkuman pembelajaran utama, refleksi pribadi selama menjalani
+              penempatan, serta masukan konstruktif untuk pelaksanaan PKL
+              berikutnya.
+            </p>
+          </div>
+
+          <div class="closing-grid">
+            <article class="closing-card">
+              <span class="closing-card-index">4.1</span>
+              <h3 class="closing-card-title">Kesimpulan</h3>
+              <p class="closing-card-text">
+                Pelaksanaan Praktik Kerja Lapangan di Illiyin Studio memberikan
+                pengalaman autentik mengenai proses pengembangan perangkat lunak
+                di dunia industri. Seluruh target pembelajaran teknis,
+                keterlibatan dalam tiga proyek utama, serta adaptasi terhadap
+                budaya kerja profesional berhasil diselesaikan dengan baik
+                sesuai bimbingan.
+              </p>
+            </article>
+            <article class="closing-card">
+              <span class="closing-card-index">4.2</span>
+              <h3 class="closing-card-title">Kesan Pelaksanaan PKL</h3>
+              <p class="closing-card-text">
+                Lingkungan kerja yang terbuka, suportif, dan terstruktur membuat
+                proses belajar terasa sangat bermakna. Arahan langsung dari
+                pembimbing lapangan serta kesempatan berdiskusi bersama tim
+                menumbuhkan rasa percaya diri, ketelitian kerja, dan pemahaman
+                yang lebih matang tentang tanggung jawab profesi di bidang
+                teknologi.
+              </p>
+            </article>
+            <article class="closing-card">
+              <span class="closing-card-index">4.3</span>
+              <h3 class="closing-card-title">Saran untuk Sekolah</h3>
+              <p class="closing-card-text">
+                Diharapkan sekolah dapat terus memperbarui materi praktikum
+                kolaborasi proyek (seperti penggunaan Git dan simulasi alur
+                kerja tim) sebelum siswa diterjunkan ke industri, serta menjaga
+                komunikasi berkala dengan pembimbing lapangan agar keselarasan
+                kompetensi siswa semakin optimal.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DOKUMENTASI ==================== -->
+      <section
+        id="dokumentasi"
+        class="section section--soft"
+        data-page-title="Dokumentasi"
+      >
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">05 — Galeri</span>
+            <h2 class="section-title">Dokumentasi PKL</h2>
+            <p class="section-lead">
+              Rekaman foto dan video kegiatan selama menjalani Praktik Kerja
+              Lapangan. Gunakan filter di bawah untuk memilah jenis dokumentasi.
+              Klik foto untuk memperbesar.
+            </p>
+          </div>
+
+          <div class="gallery-toolbar">
+            <div
+              class="filter-group"
+              role="tablist"
+              aria-label="Filter jenis dokumentasi"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+              >
+                Semua Media
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="foto"
+                role="tab"
+                aria-selected="false"
+              >
+                Foto
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="video"
+                role="tab"
+                aria-selected="false"
+              >
+                Video
+              </button>
+            </div>
+            <span class="gallery-count" id="galleryCount"
+              >Menampilkan 6 dokumentasi</span
+            >
+          </div>
+
+          <!-- CARA GANTI FOTO: hapus <div class="media-placeholder">...</div>, lalu pakai
+               <img src="LINK_FOTO_ANDA" alt="Deskripsi foto" />
+             CARA GANTI VIDEO: hapus placeholder, lalu pakai salah satu:
+               <iframe src="https://www.youtube.com/embed/ID_VIDEO_ANDA" title="Video PKL" allowfullscreen></iframe>
+               <iframe src="https://drive.google.com/file/d/ID_FILE_DRIVE_ANDA/preview" title="Video PKL" allow="autoplay"></iframe>
+               <video controls preload="metadata"><source src="LINK_VIDEO_ANDA.mp4" type="video/mp4" /></video> -->
+          <div class="gallery-grid" id="galleryGrid">
+            <figure class="gallery-item" data-type="foto">
+              <div class="media-frame">
+                <img
+                  src="https://raw.githubusercontent.com/manggalaabimata-alt/aset-laporan-internship-mang/refs/heads/main/DAY%201%20-%20OnBoarding%20with%20Mba%20Fira%20(1).jpeg"
+                  alt="OnBoarding"
+                />
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta">Foto 01 · Orientasi</span>
+                <p class="gallery-caption-text">
+                  Pengantaran &amp; On Boarding Internship siswa PKL penempatan
+                  Illiyin Studio.
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-type="foto">
+              <div class="media-frame">
+                <img
+                  src="https://raw.githubusercontent.com/manggalaabimata-alt/aset-laporan-internship-mang/refs/heads/main/DAY%202%20-%20Online%20Meeting%20with%20mentor%2C%20mas%20Arif.jpeg"
+                  alt=""
+                />
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta"
+                  >Foto 02 · Perkenalan dengan mentor</span
+                >
+                <p class="gallery-caption-text">
+                  Online meeting pertama kali sekaligus perkenalan dengan mentor
+                  (Mas Arif).
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-type="video">
+              <div class="media-frame">
+                <div class="media-placeholder">
+                  <svg
+                    class="media-placeholder-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                  </svg>
+                  <span class="media-placeholder-title"
+                    >Placeholder Video 16:9</span
+                  >
+                  <span class="media-placeholder-hint"
+                    >Ganti dengan embed YouTube, Google Drive, atau tag
+                    &lt;video&gt; Anda.</span
+                  >
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta">Video 01 · Demo Hasil Karya</span>
+                <p class="gallery-caption-text">
+                  Rekaman demo singkat fitur dan alur navigasi website yang
+                  dikembangkan selama PKL.
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-type="foto">
+              <div class="media-frame">
+                <div class="media-placeholder">
+                  <svg
+                    class="media-placeholder-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                  </svg>
+                  <span class="media-placeholder-title"
+                    >Placeholder Foto 16:9</span
+                  >
+                  <span class="media-placeholder-hint"
+                    >Ganti dengan gambar Anda melalui tag &lt;img&gt; di kode
+                    HTML.</span
+                  >
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta">Foto 03 · Diskusi Tim</span>
+                <p class="gallery-caption-text">
+                  Rapat evaluasi mingguan dan sesi tinjauan kode bersama tim
+                  pengembangan.
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-type="video">
+              <div class="media-frame">
+                <div class="media-placeholder">
+                  <svg
+                    class="media-placeholder-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                  </svg>
+                  <span class="media-placeholder-title"
+                    >Placeholder Video 16:9</span
+                  >
+                  <span class="media-placeholder-hint"
+                    >Ganti dengan embed YouTube, Google Drive, atau tag
+                    &lt;video&gt; Anda.</span
+                  >
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta">Video 02 · Presentasi Akhir</span>
+                <p class="gallery-caption-text">
+                  Cuplikan sesi pemaparan akhir hasil pekerjaan di hadapan
+                  pembimbing lapangan.
+                </p>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-type="foto">
+              <div class="media-frame">
+                <div class="media-placeholder">
+                  <svg
+                    class="media-placeholder-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                  </svg>
+                  <span class="media-placeholder-title"
+                    >Placeholder Foto 16:9</span
+                  >
+                  <span class="media-placeholder-hint"
+                    >Ganti dengan gambar Anda melalui tag &lt;img&gt; di kode
+                    HTML.</span
+                  >
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-meta">Foto 04 · Penarikan PKL</span>
+                <p class="gallery-caption-text">
+                  Penyerahan sertifikat dan foto bersama seluruh tim pada hari
+                  terakhir pelaksanaan PKL.
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          Laporan Praktik Kerja Lapangan · Manggala Abimata Hafidh · SMK Negeri
+          (2026)
+        </p>
+        <a href="#top" class="back-to-top">Kembali ke atas</a>
+      </div>
+    </footer>
+
+    <!-- Lightbox foto -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Pratinjau foto"
+    >
+      <button
+        type="button"
+        class="lightbox-btn lb-close"
+        id="lbClose"
+        aria-label="Tutup"
+      >
+        ✕
+      </button>
+      <button
+        type="button"
+        class="lightbox-btn lb-prev"
+        id="lbPrev"
+        aria-label="Foto sebelumnya"
+      >
+        ‹
+      </button>
+      <img id="lbImg" src="" alt="" />
+      <button
+        type="button"
+        class="lightbox-btn lb-next"
+        id="lbNext"
+        aria-label="Foto berikutnya"
+      >
+        ›
+      </button>
+      <p class="lightbox-caption" id="lbCaption"></p>
+    </div>
+
+    <button
+      type="button"
+      class="to-top"
+      id="toTop"
+      aria-label="Kembali ke atas"
+    >
+      ↑
+    </button>
+    <script src="script.js"></script>
+  </body>
+</html>
