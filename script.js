@@ -41,9 +41,12 @@ try {
       if (!targetEl) return;
       event.preventDefault();
       closeMobileMenu();
-      targetEl.scrollIntoView({
+      var navEl = document.querySelector(".navbar");
+      var navH = navEl ? navEl.offsetHeight : 0;
+      var y = targetEl.getBoundingClientRect().top + window.pageYOffset - navH;
+      window.scrollTo({
+        top: y < 0 ? 0 : y,
         behavior: reduceMotion ? "auto" : "smooth",
-        block: "start",
       });
     });
   });
